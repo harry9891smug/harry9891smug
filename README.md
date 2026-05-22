@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Harinder Rawat 👋
 
-<!--
-**harry9891smug/harry9891smug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Backend Engineer with 11+ years of experience building scalable SaaS platforms, high-performance REST APIs and production-grade backend systems across multiple industries.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
+Node.js • Laravel • PostgreSQL • MySQL • AWS • Docker • Redis • REST APIs • TypeScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚙️ Expertise
+- SaaS Architecture
+- Multi-tenant Systems
+- Payment Integrations
+- Production Support
+- Query Optimization
+- Backend Scalability
+
+## 🌍 Open To
+Remote Backend / Full Stack Opportunities Worldwide
+
+## 🔗 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/harinder-rawat-b0466b68/
+- Email: hnsingh215@gmail.com
